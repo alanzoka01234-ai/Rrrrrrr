@@ -1,0 +1,11 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+bulldrop.club	TRUE	/	FALSE	1999999999	INGRESSCOOKIE	1769706710.122.584.830493|a82677f21f819eab95bf31690a82a379
+bulldrop.club	TRUE	/	FALSE	1999999999	django_language	ru
+bulldrop.club	TRUE	/	FALSE	1999999999	platform	standoff
+bulldrop.club	TRUE	/	FALSE	1999999999	unleash:sessionId	436852eb-e0ec-4067-aead-2e14c75467fd
+.mail.ru	TRUE	/	FALSE	1999999999	FTID	2pQzTv3_iyIb:1769706716:0:::
+.yandex.ru	TRUE	/	FALSE	1999999999	bh	YN6p7ssGag/s69e6D7udubEG1e+fzg4=
+.bulldrop.club	TRUE	/	FALSE	1999999999	__cf_bm	rwD7YTeQ.Ug4Oc92AEfSIOq6PF_68WNYW4e4PqJ9DAY-1769706733-1.0.1.1-7hSYrEFNgPk4GRPwPY1s1KuZB5uemsOgnX8xTEKAkDif2uC916DzLJYAv6.LfUnlYFOpe5T3k7NAXtnSqcXFnuKrQJcCHXNGa.UlCXoKdhI
+bulldrop.club	TRUE	/	FALSE	1999999999	SameSite	None
+
